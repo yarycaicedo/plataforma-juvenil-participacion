@@ -1,0 +1,32 @@
+BITÁCORA DE PERMISOS - CLASE 37
+
+Nombre: Yary Caicedo
+Fecha: 09/06/2026
+Entorno: GitHub Codespaces
+
+1. ¿Qué significa el permiso -rw-rw-r--?
+Respuesta: El propietario puede leer y escribir, el grupo puede leer y escribir, y otros usuarios solo pueden leer. Es un permiso 664.
+
+2. ¿Qué significa chmod 777?
+Respuesta: Otorga permisos de lectura, escritura y ejecución a todos los usuarios: propietario, grupo y otros.
+
+3. ¿Por qué 777 es riesgoso?
+Respuesta: Porque cualquier usuario del sistema puede modificar, ejecutar o borrar el archivo, lo que puede comprometer la seguridad de información sensible.
+
+4. ¿Qué permisos son más adecuados para un archivo .env?
+Respuesta: El permiso 600, que solo permite al propietario leer y escribir el archivo, manteniéndolo completamente privado.
+
+5. ¿Por qué un archivo .env no debe estar dentro de una carpeta pública?
+Respuesta: Porque contiene credenciales sensibles como tokens y contraseñas que podrían ser accedidas por cualquier persona que tenga acceso al servidor web.
+
+6. ¿Qué pasó cuando se simuló la exposición de config-expuesto.env?
+Respuesta: El servidor pudo servir el archivo con las credenciales falsas mediante una petición curl, demostrando que cualquier persona con acceso a la URL podría ver el contenido del archivo.
+
+7. ¿Cómo se corrigió el problema?
+Respuesta: Se eliminó el archivo expuesto con rm, se restauraron los permisos correctos con chmod 755 para public y chmod 700 para privado, y se creó un .gitignore para evitar que archivos .env se suban a GitHub.
+
+8. ¿Qué relación tiene esto con Telegram, Node.js o n8n?
+Respuesta: En proyectos con Telegram, Node.js o n8n se usan tokens y credenciales que se guardan en archivos .env. Si estos archivos quedan expuestos públicamente, cualquier persona podría usar esos tokens para controlar el bot o acceder a los servicios configurados.
+
+9. ¿Qué aprendí sobre mínimo privilegio?
+Respuesta: Aprendí que cada archivo y carpeta debe tener solo los permisos necesarios para funcionar correctamente. Dar más permisos de los necesarios aumenta el riesgo de exposición y compromete la seguridad de la plataforma y los datos de la comunidad.
