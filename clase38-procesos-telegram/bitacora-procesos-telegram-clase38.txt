@@ -1,0 +1,41 @@
+BITÁCORA DE PROCESOS Y TELEGRAM - CLASE 38
+
+Nombre: Yary Caicedo
+Fecha: 09/06/2026
+Entorno: GitHub Codespaces
+
+1. ¿Qué es un proceso?
+Respuesta: Es un programa en ejecución dentro del sistema operativo que consume recursos como memoria y CPU mientras está activo.
+
+2. ¿Qué significa que un proceso esté corriendo?
+Respuesta: Significa que el programa está activo, ejecutando instrucciones y respondiendo a eventos en tiempo real.
+
+3. ¿Qué puede pasar si un proceso se detiene?
+Respuesta: El servicio deja de funcionar, los usuarios no pueden acceder a la plataforma y se interrumpe la comunicación comunitaria.
+
+4. ¿Qué comandos usé para observar procesos?
+Respuesta: ps aux, ps aux | grep node, pgrep node y top.
+
+5. ¿Qué es un bot de Telegram?
+Respuesta: Es un programa automatizado que puede enviar y recibir mensajes en Telegram siguiendo instrucciones programadas.
+
+6. ¿Qué es un token?
+Respuesta: Es una credencial única que identifica y autoriza el acceso al bot de Telegram desde una aplicación externa.
+
+7. ¿Por qué el token no debe publicarse?
+Respuesta: Porque cualquier persona que lo tenga puede controlar el bot, enviar mensajes en su nombre y comprometer la seguridad de la plataforma.
+
+8. ¿Dónde se guardó el token?
+Respuesta: En el archivo .env dentro de la carpeta de práctica, protegido con .gitignore para no subirse a GitHub.
+
+9. ¿Por qué .env debe estar en .gitignore?
+Respuesta: Para evitar que las credenciales sensibles queden expuestas públicamente en el repositorio de GitHub.
+
+10. ¿Qué diferencia hay entre telegram-test.js y bot-observacion.js?
+Respuesta: telegram-test.js envía un solo mensaje y termina, mientras que bot-observacion.js mantiene un proceso activo esperando mensajes continuamente.
+
+11. ¿Cómo puede servir Telegram a una comunidad digital?
+Respuesta: Permite enviar notificaciones, alertas y mensajes a la comunidad de forma rápida y accesible desde cualquier dispositivo.
+
+12. ¿Qué información no debería enviarse por un bot sin protocolo?
+Respuesta: Datos personales, documentos de identidad, información de salud, denuncias reales, información de menores de edad ni casos sensibles de beneficiarios.
