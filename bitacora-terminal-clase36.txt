@@ -1,0 +1,108 @@
+BITÁCORA DE TERMINAL - CLASE 36
+Código abierto, soberanía tecnológica y primeros pasos en terminal
+
+Nombre del estudiante: Yary Caicedo
+Fecha: 09/06/2026
+Clase: 36
+Entorno usado: Git Bash en Windows
+
+1. ¿Qué es un sistema operativo?
+Respuesta: Es el software base que gestiona los recursos del computador y permite que los demás programas funcionen. Actúa como intermediario entre el hardware y las aplicaciones.
+
+2. ¿Qué es el código abierto?
+Respuesta: Es un modelo de desarrollo de software en el que el código fuente es público y puede ser revisado, modificado y distribuido por cualquier persona, lo que favorece la transparencia y la colaboración.
+
+3. ¿Qué significa soberanía tecnológica?
+Respuesta: Es la capacidad de una comunidad o institución de controlar y decidir sobre las herramientas tecnológicas que usa, sin depender exclusivamente de empresas privadas o sistemas cerrados.
+
+4. ¿Qué es Linux?
+Respuesta: Es un sistema operativo de código abierto creado por Linus Torvalds. Es la base de muchos sistemas usados en servidores, computadores y dispositivos en todo el mundo.
+
+5. ¿Qué es Debian?
+Respuesta: Es una distribución de Linux estable y de código abierto, muy usada en servidores por su seguridad y confiabilidad.
+
+6. ¿Qué es un servidor?
+Respuesta: Es un computador o sistema que provee servicios, archivos o recursos a otros computadores conectados en una red.
+
+7. ¿Qué es una terminal?
+Respuesta: Es una interfaz de texto que permite al usuario interactuar directamente con el sistema operativo mediante comandos escritos.
+
+8. Comandos ejecutados y resultado observado:
+
+Comando: whoami
+Resultado: USUARIO
+
+Comando: hostname
+Resultado: DESKTOP-O7C2QCS
+
+Comando: date
+Resultado: Tue Jun 9 16:39:01 HPS 2026
+
+Comando: pwd
+Resultado: /c/Users/USUARIO
+
+Comando: ls
+Resultado: Listado de carpetas y archivos del directorio personal del usuario.
+
+Comando: ls -la
+Resultado: Listado detallado con permisos, fechas y archivos ocultos del directorio personal.
+
+Comando: mkdir practica-linux
+Resultado: Se creó la carpeta practica-linux correctamente.
+
+Comando: cd practica-linux
+Resultado: Se ingresó a la carpeta practica-linux.
+
+Comando: touch notas.txt
+Resultado: Se creó el archivo notas.txt vacío.
+
+Comando: echo "Mi primera practica en terminal Debian" > notas.txt
+Resultado: Se escribió el texto dentro del archivo notas.txt.
+
+Comando: cat notas.txt
+Resultado: Mi primera practica en terminal Debian
+
+Comando: cp notas.txt copia-notas.txt
+Resultado: Se creó una copia del archivo llamada copia-notas.txt.
+
+Comando: mv copia-notas.txt notas-renombradas.txt
+Resultado: El archivo fue renombrado a notas-renombradas.txt.
+
+Comando: mkdir respaldo
+Resultado: Se creó la carpeta respaldo.
+
+Comando: mv notas-renombradas.txt respaldo/
+Resultado: El archivo fue movido a la carpeta respaldo.
+
+Comando: df -h
+Resultado: Se mostró el espacio disponible en disco. C: tiene 238G total con 18G disponibles.
+
+Comando: free -h
+Resultado: Comando no disponible en Git Bash en Windows.
+
+Comando: uname -a
+Resultado: MINGW64_NT-10.0-26200 DESKTOP-O7C2QCS 3.6.7 x86_64 Msys
+
+Comando: history
+Resultado: Se mostró el historial de comandos ejecutados en la terminal.
+
+Comando: ip a
+Resultado: Comando no disponible en Git Bash en Windows.
+
+Comando: top
+Resultado: Comando no disponible en Git Bash en Windows.
+
+9. ¿Qué comando me pareció más útil y por qué?
+Respuesta: El comando ls -la porque permite ver todos los archivos del directorio incluyendo los ocultos, con sus permisos y fechas, lo que facilita revisar el estado completo de una carpeta.
+
+10. ¿Qué aprendí sobre el uso responsable de la terminal?
+Respuesta: Aprendí que la terminal es una herramienta poderosa que debe usarse con responsabilidad. No se deben ejecutar comandos que no se entienden, ni borrar archivos del sistema, ni compartir contraseñas o información sensible.
+
+11. ¿Qué información no debo publicar en capturas o evidencias?
+Respuesta: No debo publicar direcciones IP, usuarios del sistema, tokens, contraseñas, rutas internas del servidor ni ninguna información que pueda comprometer la seguridad del sistema.
+
+12. ¿Qué cuidados debo tener al trabajar en un servidor?
+Respuesta: Debo verificar mi ubicación con pwd antes de actuar, revisar los archivos con ls, no usar sudo sin autorización, no borrar archivos del sistema y no finalizar procesos activos.
+
+13. ¿Cómo se relaciona la terminal con la soberanía tecnológica?
+Respuesta: La terminal permite administrar directamente el sistema operativo sin depender de interfaces gráficas comerciales, lo que da mayor control y autonomía sobre la infraestructura digital, favoreciendo la soberanía tecnológica.
