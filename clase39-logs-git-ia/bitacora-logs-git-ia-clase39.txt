@@ -1,0 +1,24 @@
+BITÁCORA OPERATIVA - CLASE 39
+Logs, Git e IA responsable
+
+Nombre: Yary Caicedo
+Fecha: 10/06/2026
+Entorno: GitHub Codespaces
+
+1. ¿Qué es un log?
+Respuesta: Es un registro que documenta eventos, mensajes y errores que ocurren durante la ejecución de una aplicación, permitiendo conocer su comportamiento en tiempo real.
+
+2. ¿Por qué un log ayuda a diagnosticar?
+Respuesta: Porque muestra exactamente qué ocurrió, en qué momento y con qué resultado, facilitando identificar dónde falló una aplicación sin necesidad de adivinar.
+
+3. ¿Qué diferencia hay entre INFO, WARN y ERROR?
+Respuesta: INFO informa que algo ocurrió normalmente. WARN advierte sobre algo que debe revisarse pero no detiene la aplicación. ERROR indica que algo necesario falló y requiere atención inmediata.
+
+4. ¿Qué log observé en la práctica?
+Respuesta: Observé mensajes INFO al iniciar la aplicación, un WARN de advertencia de práctica y mensajes ERROR indicando que faltaban las variables TELEGRAM_BOT_TOKEN y TELEGRAM_CHAT_ID.
+
+5. ¿Qué significa el error observado?
+Respuesta: Significa que la aplicación no encontró las variables de entorno necesarias para conectarse con Telegram, lo que impediría su funcionamiento en producción.
+
+6. ¿Qué información sensible no debo compartir en logs?
+Respuesta: No debo compartir
